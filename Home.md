@@ -65,9 +65,7 @@ hologram.kill();
 hologram.spawn(LOCATION);
 ```
 
-# Animations
-
-### Create an animation
+### Animations
 
 **Text animation**
 This animation changes the text content every _x_ ticks after _x_ ticks
