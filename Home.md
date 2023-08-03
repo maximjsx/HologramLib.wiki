@@ -1,4 +1,9 @@
 Welcome to the HologramAPI wiki!
 
+# Installation
 
-[Getting started](https://github.com/MaximFiedler/HologramAPI/wiki/Getting-started)
+# First steps
+
+# Animations
+
+# Other
