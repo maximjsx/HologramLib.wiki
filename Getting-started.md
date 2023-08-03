@@ -2,7 +2,7 @@
 ---------------------------------------------------------------------
 ### Creating a hologram
 
-> Display.Billboard.CENTER = the hologram rotates to the player like a nametag<br>
+> Display.Billboard.CENTER = the hologram rotates to the player like a nametag (default value)<br>
 > Display.Billboard.FIXED = The holograms rotation is fixed<br>
 > Display.Billboard.VERTICAL = The hologram only rotates to the left and right (is horizontally fixed)<br>
 > Display.Billboard.HORIZONTAL = The hologram only rotates up and down (is vertically fixed)<br>
@@ -12,7 +12,7 @@ TextHologram hologram = new TextHologram("your_hologram_id")
                 .setText(ChatColor.AQUA + "Hello world!")
                 .addLine(ChatColor.RED + "Second line")
                 .addLine(ChatColor.DARK_PURPLE + "Third line")
-                .setBillboard(Display.Billboard.CENTER)
+                .setBillboard(Display.Billboard.VERTICAL)
                 .setTextShadow(true)
                 .setBackgroundColor(Color.fromARGB(0/*Opacity*/, 255/*Red*/, 236/*Green*/, 222/*Blue*/))
                 .spawn(location);
