@@ -1,5 +1,3 @@
-# Installation
-
 - Download HologramAPI-[version]**.jar** file from the [latest release](https://github.com/MaximFiedler/HologramAPI/releases)
 - Upload the HologramAPI-[version]**.jar** file on your server (_yourserver/**plugins**_ folder)
 - Add the plugin as a dependency to your plugin and use it
