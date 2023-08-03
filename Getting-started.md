@@ -11,17 +11,19 @@
 TextHologram hologram = new TextHologram("your_hologram_id")
                 .setText(ChatColor.AQUA + "Hello world!")
                 .addLine(ChatColor.RED + "Second line")
-                .addLine(ChatColor.DARK_PURPLE + "Third line")
+                .addLine("Third line")
+                .addLine("Another line...") // You can add as many lines as you want
                 .setBillboard(Display.Billboard.VERTICAL)
                 .setTextShadow(true)
-                .setBackgroundColor(Color.fromARGB(0/*Opacity*/, 255/*Red*/, 236/*Green*/, 222/*Blue*/))
+                .setBackgroundColor(Color.fromARGB(0/*Opacity*/, 255/*Red*/, 236/*Green*/, 222/*Blue*/)) // You can use the https://htmlcolorcodes.com/color-picker/ to get the RGB color you want!
                 .spawn(location);
 ```
 
-You can change the attributes of the hologram afterwards but you always need to call the TextHologram#update() method to apply the changes to the hologram
+You can change the attributes of the hologram afterwards but you always **need** to call the TextHologram#**update()** method to apply the changes to the hologram
 
 ```java
-hologram.setSize(5,5,5);
+hologram.setSize(0.5F,0.5F,0.5F); // The hologram is now 50% smaller
+hologram.setSize(5,5,5); // And now 5 times bigger
 hologram.addLine("Another hologram line");
 hologram.update();
 ```
