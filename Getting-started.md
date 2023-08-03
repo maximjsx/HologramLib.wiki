@@ -1,5 +1,5 @@
 # First steps
-
+---------------------------------------------------------------------
 ### Creating a hologram
 
 > Display.Billboard.CENTER = the hologram rotates to the player like a nametag<br>
@@ -32,7 +32,7 @@ This means you can just call the TextHologram#spawn() method
 hologram.kill();
 hologram.spawn(LOCATION);
 ```
-
+---------------------------------------------------------------------
 ### Animations
 
 **Text animation**
@@ -61,6 +61,7 @@ HologramAPI.getHologramManager().applyAnimation(hologram, animation);
 ```java
 HologramAPI.getHologramManager().cancelAnimation(hologram);
 ```
+---------------------------------------------------------------------
 
 # Other
 
