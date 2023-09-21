@@ -2,7 +2,6 @@
 ---------------------------------------------------------------------
 ### Creating a hologram
 
-> **Note**  
 > Display.Billboard.CENTER = the hologram rotates to the player like a nametag (default value)<br>
 > Display.Billboard.FIXED = The holograms rotation is fixed<br>
 > Display.Billboard.VERTICAL = The hologram only rotates to the left and right (is horizontally fixed)<br>
