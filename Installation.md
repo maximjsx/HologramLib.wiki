@@ -1,4 +1,4 @@
-- Download HologramAPI-[version]**.jar** file from the [latest release](https://github.com/MaximFiedler/HologramAPI/releases)
+- Download HologramAPI-[version]**.jar** file from the [latest release](https://github.com/max1mde/HologramAPI/releases)
 - Upload the HologramAPI-[version]**.jar** file on your server (_yourserver/**plugins**_ folder)
 - Add the plugin as a dependency to your plugin and use it
 
@@ -9,7 +9,7 @@ repositories {
 }
 
 dependencies {
-  implementation 'com.github.MaximFiedler:HologramAPI:1.1.4'
+  implementation 'com.github.max1mde:HologramAPI:1.1.4'
 }
 ```
 **Maven installation**
@@ -20,7 +20,7 @@ dependencies {
 </repository>
 
 <dependency>
-  <groupId>com.github.MaximFiedler</groupId>
+  <groupId>com.github.max1mde</groupId>
   <artifactId>HologramAPI</artifactId>
   <version>1.1.4</version>
 </dependency>
