@@ -9,14 +9,19 @@
 
 ```java
 TextHologram hologram = new TextHologram("your_hologram_id")
-                .setText(ChatColor.AQUA + "Hello world!")
-                .addLine(ChatColor.RED + "Second line")
-                .addLine("Third line")
-                .addLine("Another line...") // You can add as many lines as you want
+                .setMiniMessageText("<aqua>Hello world!")
+                .setSeeThroughBlocks(false)
                 .setBillboard(Display.Billboard.VERTICAL)
-                .setTextShadow(true)
-                .setBackgroundColor(Color.fromARGB(0/*Opacity*/, 255/*Red*/, 236/*Green*/, 222/*Blue*/)) // You can use the https://htmlcolorcodes.com/color-picker/ to get the RGB color you want!
-                .spawn(location);
+                .setShadow(true)
+                .setScale(1.5F,1.5F,1.5F)
+                .setTextOpacity((byte) 200)
+                .setBackgroundColor(Color.fromARGB(0/*Opacity*/, 255/*Red*/, 236/*Green*/, 222/*Blue*/).asARGB()); // You can use the https://htmlcolorcodes.com/color-picker/ to get the RGB color you want!
+```
+
+Spawn and remove your hologram
+```
+HologramAPI.getHologram().spawn(hologram, <location>);
+HologramAPI.getHologram().remove(hologram);
 ```
 
 You can change the attributes of the hologram afterwards but you always **need** to call the TextHologram#**update()** method to apply the changes to the hologram
@@ -24,7 +29,7 @@ You can change the attributes of the hologram afterwards but you always **need**
 ```java
 hologram.setSize(0.5F,0.5F,0.5F); // The hologram is now 50% smaller
 hologram.setSize(5,5,5); // And now 5 times bigger
-hologram.addLine("Another hologram line");
+hologram.setMiniMessageText("<red>Updated text!")
 hologram.update();
 ```
 
@@ -64,15 +69,3 @@ HologramAPI.getHologramManager().applyAnimation(hologram, animation);
 HologramAPI.getHologramManager().cancelAnimation(hologram);
 ```
 ---------------------------------------------------------------------
-
-# Other
-
-**Kill all holograms with same ID**
-```java
-HologramAPI.getHologramManager().removeAll("your_hologram_id");
-```
-
-Get all holograms with the same ID as a list
-```java
-List<TextHologram> test_holograms = HologramAPI.getHologramManager().getHologramsByID("your_hologram_id");
-```
