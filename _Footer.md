@@ -1,0 +1,1 @@
+<img width="600px" src="assets/banner.png">
