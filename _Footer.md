@@ -1,1 +1,1 @@
-<img width="600px" src="https://github.com/max1mde/HologramLib/assets/banner.png">
+<img width="600px" src="https://github.com/max1mde/HologramLib/tree/master/assets/banner.png">
