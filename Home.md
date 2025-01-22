@@ -1,11 +1,11 @@
 ## Quick Navigation
 
-- [Installation](Installation)
-- [Getting Started](Getting-Started)
-- [Creating Holograms](Creating-Holograms)
-- [Animations](Animations)
-- [Leaderboards](Leaderboards)
-- [Hologram Management](Hologram-Management)
+- [Installation](1.-Installation)
+- [Getting Started](2.-Getting-Started)
+- [Creating Holograms](3.-Creating-Holograms)
+- [Hologram Management](4.-Hologram-Management)
+- [Leaderboards](5.-Leaderboards)
+- [Animations](6.-Animations)
 
 ## About HologramLib
 
