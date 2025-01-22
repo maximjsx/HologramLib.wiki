@@ -118,3 +118,8 @@ hologramManager.remove(leaderboard.getFirstPlaceHead());
        20L * 30 // Update every 30 seconds
    );
    ```
+
+## Related Topics
+- [Creating Holograms](Creating-Holograms) for hologram creation
+- [Animations](Animations) for text animation management
+- [Hologram Management](Hologram-Management) for advanced hologram management
