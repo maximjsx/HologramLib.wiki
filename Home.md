@@ -26,10 +26,10 @@ HologramLib is a powerful and flexible hologram library for Minecraft servers, s
 
 ## Compatibility
 
-✅ Folia
-✅ Paper
-✅ Purpur
-✅ Minecraft 1.19.4 - 1.21
+✅ Folia  
+✅ Paper  
+✅ Purpur  
+✅ Minecraft 1.19.4 - 1.21  
 
 ## Getting Help
 
