@@ -1,6 +1,6 @@
-# Getting Started with the API
-
 This guide covers the fundamental concepts and initial setup required to start using HologramLib in your plugin.
+
+<img src="https://github.com/user-attachments/assets/3099c72c-c44c-4ce0-a363-b11073f41864" width="300">
 
 ## Initializing HologramLib
 
