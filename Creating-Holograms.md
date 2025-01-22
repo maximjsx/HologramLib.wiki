@@ -1,5 +1,7 @@
 This guide covers all types of holograms available in HologramLib and their customization options.
 
+<img src="https://github.com/user-attachments/assets/8d43b0b8-55d0-469e-bf4d-abc3e6fa06e0" width="300">
+
 ## Text Holograms
 
 ### Basic Creation
