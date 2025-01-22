@@ -1,44 +1,91 @@
-# Installation
+## Prerequisites
 
-- Download packet events https://www.spigotmc.org/resources/80279/
-- Download HologramLib-[version]**.jar** file from the [latest release](https://github.com/max1mde/HologramLib/releases)
-- Upload the HologramLib-[version]**.jar** and packet events file on your server (_yourserver/**plugins**_ folder)
-- Add the plugin as a dependency to your plugin and use it
+HologramLib requires:
+- [PacketEvents](https://www.spigotmc.org/resources/80279/) installed on your server
+- Minecraft version 1.19.4 or higher
 
-> [!NOTE]  
-> You might also want to add [packetevents](https://github.com/retrooper/packetevents/wiki/Depending-on-pre%E2%80%90built-PacketEvents) as a compile-only dependency to your plugin  
-> if you want to use (import) certain features, such as the `ItemStack` for the item hologram.
+## Server Installation
 
-**Gradle installation**
+1. Download the following files:
+   - `HologramLib-[version].jar` from the [latest release](https://github.com/max1mde/HologramLib/releases)
+   - `packetevents-[version].jar` from [SpigotMC](https://www.spigotmc.org/resources/80279/)
+
+2. Place both jar files in your server's `plugins` folder
+
+## Adding as Dependency
+
+### Gradle
+
+Add to your `build.gradle`:
+
 ```groovy
 repositories {
-  maven { url 'https://jitpack.io' }
+    maven { url 'https://jitpack.io' }
 }
 
 dependencies {
-  compileOnly 'com.github.max1mde:HologramLib:1.6.6'
+    compileOnly 'com.github.max1mde:HologramLib:1.6.7'
 }
 ```
-**Maven installation**
+
+<details> <summary>Click to expand Kotlin DSL version</summary>
+
+````kotlin
+repositories {
+    maven("https://jitpack.io")
+}
+
+dependencies {
+    compileOnly("com.github.max1mde:HologramLib:1.6.7")
+}
+````
+
+</details>
+
+### Maven
+
+Add to your `pom.xml`:
+
 ```xml
 <repository>
-  <id>jitpack.io</id>
-  <url>https://jitpack.io</url>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
 </repository>
 
 <dependency>
-  <groupId>com.github.max1mde</groupId>
-  <artifactId>HologramLib</artifactId>
-  <version>1.6.6</version>
-  <scope>provided</scope>
+    <groupId>com.github.max1mde</groupId>
+    <artifactId>HologramLib</artifactId>
+    <version>1.6.7</version>
+    <scope>provided</scope>
 </dependency>
 ```
-Add this to your plugin
-`plugin.yml`
-```yml
+
+## Plugin Configuration
+
+Add HologramLib as a dependency in your `plugin.yml`:
+
+```yaml
 depend:
-  - HologramLib
+    - HologramLib
 ```
 
-> [!IMPORTANT]  
-> Using `minimize()` in your shadow jar configuration could break HologramLib.
+## PacketEvents Integration
+
+If you plan to use features like `ItemStack` for item holograms, [you'll need to add PacketEvents as a compile-only dependency](https://github.com/retrooper/packetevents/wiki/Depending-on-pre%E2%80%90built-PacketEvents).
+
+
+## Important Notes
+
+- When using Shadow Jar, avoid using `minimize()` as it can break HologramLib functionality
+- Always use the latest version of HologramLib for best compatibility and features
+- Keep PacketEvents updated
+
+## Verification
+
+To verify your installation:
+
+1. Start your server
+2. Check the console for any HologramLib startup messages
+3. Verify that both HologramLib and PacketEvents are listed in the plugins list (`/plugins`)
+
+If you encounter any issues during installation, join our [Discord server](https://discord.gg/2UTkYj26B4) for support.
