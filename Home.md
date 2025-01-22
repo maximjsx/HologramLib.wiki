@@ -1,8 +1,3 @@
-# HologramLib Wiki
-
-Welcome to the HologramLib wiki! 
-This comprehensive guide will help you understand and implement holograms in your Minecraft plugins using HologramLib.
-
 ## Quick Navigation
 
 - [Installation](Installation)
