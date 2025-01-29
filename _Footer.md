@@ -1,7 +1,10 @@
 <div align="center">
-  <a href="https://discord.com/invite/2UTkYj26B4">Discord</a> ·
-  <a href="https://github.com/max1mde/HologramLib/releases/latest">Latest Release</a> ·
-  <a href="https://www.spigotmc.org/resources/111746/">SpigotMC</a> ·
-  <a href="https://github.com/max1mde/HologramLib/blob/master/LICENSE">License</a>
-<img src="https://github.com/user-attachments/assets/d7e28d1e-6b10-4245-b4ea-5214320e781d">
+  <img src="https://github.com/user-attachments/assets/d7e28d1e-6b10-4245-b4ea-5214320e781d">
+  <sub>Used by 50+ servers | 2.000+ downloads across platforms</sub><br>
+  <a href="https://www.spigotmc.org/resources/111746/">SpigotMC</a> •
+  <a href="https://hangar.papermc.io/max1mde/HologramLib">Hangar</a> •
+  <a href="https://modrinth.com/plugin/hologramlib">Modrinth</a> •
+  <a href="https://github.com/max1mde/HologramLib/releases/latest">Latest Release</a> •
+  <a href="https://discord.gg/2UTkYj26B4">Support</a><br>
+  <sub>License: GPL-3.0 | © 2025 <a href="https://github.com/max1mde/">Maxim</a></sub>
 </div>
