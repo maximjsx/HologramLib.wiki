@@ -1,4 +1,4 @@
-## Quick Navigation
+# Quick Navigation
 
 - [Installation](1.-Installation)
 - [Getting Started](2.-Getting-Started)
@@ -18,13 +18,6 @@ HologramLib is a powerful and flexible hologram library for Minecraft servers, s
 - Automated leaderboard generation
 - Advanced customization options
 - Entity attachment support
-
-## Compatibility
-
-✅ Folia  
-✅ Paper  
-✅ Purpur  
-✅ Minecraft 1.19.4 - 1.21  
 
 ## Getting Help
 
