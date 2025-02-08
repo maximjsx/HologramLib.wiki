@@ -1,6 +1,6 @@
 # Navigation
 
-<sup>HologramLib is a Java library compatible with Minecraft version 1.19.4 and above.<br> It is designed for use with Paper server software and its forks.</sup>
+<sup>HologramLib is a Java library compatible with Minecraft version 1.19.4 and above.<br> It is designed for use with the Paper server software and its forks.</sup>
 
 1. [Installation](1.-Installation)
 2. [Getting Started](2.-Getting-Started)
