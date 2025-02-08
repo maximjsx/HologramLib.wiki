@@ -1,23 +1,14 @@
-# Quick Navigation
+# Navigation
 
-- [Installation](1.-Installation)
-- [Getting Started](2.-Getting-Started)
-- [Creating Holograms](3.-Creating-Holograms)
-- [Hologram Management](4.-Hologram-Management)
-- [Leaderboards](5.-Leaderboards)
-- [Animations](6.-Animations)
+<sup>HologramLib is a Java library compatible with Minecraft version 1.19.4 and above.<br> It is designed for use with Paper server software and its forks.</sup>
 
-## About HologramLib
+1. [Installation](1.-Installation)
+2. [Getting Started](2.-Getting-Started)
+   - [Creating Holograms](3.-Creating-Holograms)
+   - [Hologram Management](4.-Hologram-Management)
+   - [Leaderboards](5.-Leaderboards)
+   - [Animations](6.-Animations)
 
-HologramLib is a powerful and flexible hologram library for Minecraft servers, supporting versions 1.19.4 through 1.21. It provides:
-
-- Text, Block & Item Holograms
-- Text animations with MiniMessage support
-- Packet-based implementation for optimal performance
-- Per-player hologram visibility
-- Automated leaderboard generation
-- Advanced customization options
-- Entity attachment support
 
 ## Getting Help
 
