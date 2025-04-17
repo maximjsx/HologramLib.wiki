@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/d7e28d1e-6b10-4245-b4ea-5214320e781d">
   <sub>Used by 50+ servers | 2,000+ downloads across platforms</sub><br>
   <a href="https://www.spigotmc.org/resources/111746/">SpigotMC</a> •
-  <a href="https://hangar.papermc.io/HologramLib/HologramLib">Hangar</a> •
+  <a href="https://hangar.papermc.io/maximjsx/HologramLib">Hangar</a> •
   <a href="https://modrinth.com/plugin/hologramlib">Modrinth</a> •
   <a href="https://github.com/HologramLib/HologramLib/releases/latest">Latest Release</a> •
   <a href="https://discord.gg/2UTkYj26B4">Support</a><br>
