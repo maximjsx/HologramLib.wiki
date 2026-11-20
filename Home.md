@@ -14,8 +14,8 @@
 
 - Check our [Example Plugin](https://github.com/HologramLib/ExamplePlugin)
 - Join our [Discord Server](https://discord.gg/2UTkYj26B4)
-- Report issues on [GitHub](https://github.com/HologramLib/HologramLib/issues)
+- Report issues on [GitHub](https://github.com/maximjsx/HologramLib/issues)
 
 ## Latest Version
 
-[![](https://jitpack.io/v/HologramLib/HologramLib.svg)](https://jitpack.io/#HologramLib/HologramLib)
+[![](https://jitpack.io/v/maximjsx/HologramLib.svg)](https://jitpack.io/#maximjsx/HologramLib)
