@@ -2,7 +2,7 @@
   <img src="https://github.com/user-attachments/assets/d7e28d1e-6b10-4245-b4ea-5214320e781d">
   <a alt="o7studios" href="https://o7.studio"><img src="https://i.imgur.com/pniirmi.png"></a>
   
-  <sub>Used by 100+ servers | 10,000+ downloads across platforms</sub><br>
+  <sub>Used by 100+ servers | 15,000+ downloads across platforms</sub><br>
   <a href="https://www.spigotmc.org/resources/111746/">SpigotMC</a> •
   <a href="https://hangar.papermc.io/maximjsx/HologramLib">Hangar</a> •
   <a href="https://modrinth.com/plugin/hologramlib">Modrinth</a> •
