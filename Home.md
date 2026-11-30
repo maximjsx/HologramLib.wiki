@@ -10,9 +10,9 @@
 6. [Animations](6.-Animations): text animations, motions, paths, transitions, shatter
 7. [Interactions](7.-Interactions): clickable holograms, click event, menus, paged holograms
 8. [More Hologram Types](8.-More-Hologram-Types): podium, progress bar, particles, item labels, backdrop
-9. [Persistent Holograms and Commands](9.-Persistent-Holograms-and-Commands): `/holo`, click actions, imports, `messages.yml`
+9. [Persistent Holograms and Commands](9.-Persistent-Holograms-and-Commands): `/hl`, click actions, imports, `messages.yml`
 
-Run `/holo demo` on a test server to see every hologram type and animation around you.
+Run `/hl demo` on a test server to see every hologram type and animation around you.
 
 ## Getting help
 
